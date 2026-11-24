@@ -829,5 +829,8 @@
       "createdAt": "2026-11-06T05:26:31.821Z"
     }
   ],
-  "liveGame": null
+  "liveGame": {
+    "gameId": "NZuBXZxC",
+    "startedAt": "2026-11-24T04:52:26.497Z"
+  }
 }
