@@ -881,10 +881,61 @@
         }
       ],
       "createdAt": "2026-11-24T04:52:26.497Z"
+    },
+    {
+      "id": "YGL841vz",
+      "seasonId": "tWhW3hs0",
+      "date": "2026-11-27",
+      "mode": "season",
+      "status": "finished",
+      "players": [
+        "cKc2LnIe",
+        "2rylYTr8",
+        "IqhoGQt_",
+        "Di2USM-i"
+      ],
+      "buyIns": [
+        {
+          "player": "cKc2LnIe",
+          "amount": 1000,
+          "at": "2026-11-27T05:11:38.402Z"
+        },
+        {
+          "player": "2rylYTr8",
+          "amount": 1000,
+          "at": "2026-11-27T05:11:41.035Z"
+        },
+        {
+          "player": "IqhoGQt_",
+          "amount": 1000,
+          "at": "2026-11-27T05:11:42.540Z"
+        },
+        {
+          "player": "Di2USM-i",
+          "amount": 1000,
+          "at": "2026-11-27T05:11:44.688Z"
+        }
+      ],
+      "cashOuts": [
+        {
+          "player": "cKc2LnIe",
+          "amount": 1310
+        },
+        {
+          "player": "2rylYTr8",
+          "amount": 380
+        },
+        {
+          "player": "IqhoGQt_",
+          "amount": 1490
+        },
+        {
+          "player": "Di2USM-i",
+          "amount": 820
+        }
+      ],
+      "createdAt": "2026-11-27T05:11:37.153Z"
     }
   ],
-  "liveGame": {
-    "gameId": "YGL841vz",
-    "startedAt": "2026-11-27T05:11:37.153Z"
-  }
+  "liveGame": null
 }
