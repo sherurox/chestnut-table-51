@@ -883,5 +883,8 @@
       "createdAt": "2026-11-24T04:52:26.497Z"
     }
   ],
-  "liveGame": null
+  "liveGame": {
+    "gameId": "YGL841vz",
+    "startedAt": "2026-11-27T05:11:37.153Z"
+  }
 }
